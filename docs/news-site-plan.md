@@ -1,5 +1,15 @@
 # Day Watch news structure
 
+## Two free editions · 12 December 2026
+
+This policy supersedes earlier pilot instructions. Publish the Morning Brief at 0800 and Evening Brief at 1700 Pacific. On the first run at or after a slot, check main and prior deliveries and produce only the newest due edition if absent. Noon is a private marketing review only. Keep Notes off Substack until authorized zero-cost automatic posting is verified. Never require manual Notes.
+
+Use separate Global Affairs and U.S. Domestic Affairs sections in each edition. Cover consequential U.S. policy, politics, economics, security, infrastructure and financial markets. Separate observed prices and data from interpretation. Avoid personalized advice and filler. Apply the same evidence standard to all sources and formats, including promotion. Independently corroborate material claims, attribute assertions, distinguish uncertainty and opinion, include inconvenient evidence and verified responses, and correct errors visibly. Omit propaganda unless the attempt to influence is itself newsworthy.
+
+Use morning-brief-YYYY-MM-DD.html and evening-brief-YYYY-MM-DD.html under news/charlemagne/. Show HHMM PST/PDT | DD MMM YYYY with the applicable abbreviation and a separate actual Pacific publication time. Verify the live article before rotating the feature and red dated morning-brief-link on news/index.html, the matching preview on the Charlemagne index, map page link and archive. Keep the latest edition overnight. Verify destinations and notify once per live edition.
+
+Keep the full paid analysis private and What We’re Watching inside the combined assessment. Keep urgent safety information free. Maintain hourly monitoring and reserve STRATEGIC UPDATE for significant developments including breakthroughs. Preserve earlier editions and links.
+
 Implemented 9 November 2026.
 
 | Address | Purpose |

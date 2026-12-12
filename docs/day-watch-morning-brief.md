@@ -1,11 +1,21 @@
-# The Day Watch morning briefing pilot
+# The Day Watch briefing guide
+
+## Two free editions · 12 December 2026
+
+This policy supersedes earlier pilot instructions. Publish the Morning Brief at 0800 and Evening Brief at 1700 Pacific. On the first run at or after a slot, check main and prior deliveries and produce only the newest due edition if absent. Noon is a private marketing review only. Keep Notes off Substack until authorized zero-cost automatic posting is verified. Never require manual Notes.
+
+Use separate Global Affairs and U.S. Domestic Affairs sections in each edition. Cover consequential U.S. policy, politics, economics, security, infrastructure and financial markets. Separate observed prices and data from interpretation. Avoid personalized advice and filler. Apply the same evidence standard to all sources and formats, including promotion. Independently corroborate material claims, attribute assertions, distinguish uncertainty and opinion, include inconvenient evidence and verified responses, and correct errors visibly. Omit propaganda unless the attempt to influence is itself newsworthy.
+
+Use morning-brief-YYYY-MM-DD.html and evening-brief-YYYY-MM-DD.html under news/charlemagne/. Show HHMM PST/PDT | DD MMM YYYY with the applicable abbreviation and a separate actual Pacific publication time. Verify the live article before rotating the feature and red dated morning-brief-link on news/index.html, the matching preview on the Charlemagne index, map page link and archive. Keep the latest edition overnight. Verify destinations and notify once per live edition.
+
+Keep the full paid analysis private and What We’re Watching inside the combined assessment. Keep urgent safety information free. Maintain hourly monitoring and reserve STRATEGIC UPDATE for significant developments including breakthroughs. Preserve earlier editions and links.
 
 Owner: Dr. Tim James. Prepared 17 November 2026.
 
 ## Reader offer
 The Day Watch Morning Brief gives readers a compact, sourced account of consequential events. Strategic Development Watch supplies developing coverage and the regional map. The Charlemagne Assessment supplies deeper interpretation, implications and the next evidence to watch.
 
-Pilot delivery: prepare one morning packet daily around 8 a.m. America/Los_Angeles. The existing hourly watch continues its existing work. The morning task prepares Substack and video drafts for Tim. Verified public web editions may be published under Tim's standing authorization. Substack email delivery and YouTube uploads require their own available authorized publishing route.
+The morning task prepares Substack and video drafts for Tim. Verified public web editions may be published under Tim's standing authorization. Substack email delivery and YouTube uploads require their own available authorized publishing route.
 
 ## Web presentation
 Use warm gold (#f3d58a) for The Day Watch Morning Brief H1, sky blue (#80ceff) for The Charlemagne Assessment H2, and soft green (#a4dfb1) for Scriptural perspective H2 against the existing dark background. Keep the assessment and scripture heading IDs as assessment and scripture. Add generous top spacing and a visible divider before both major sections. Keep story titles subordinate. Match the November 17 sample CSS for later public editions. Preserve semantic H1/H2 structure. Substack styling depends on its editor and theme capabilities.
@@ -56,7 +66,7 @@ Our deeper Charlemagne Assessment asks what would change the picture. That quest
 You can read today's free sample, inspect its sources and follow the Strategic Development Watch map at TheDayWatch.com. Subscribe through The Day Watch on Substack for our published studies and assessments. Thank you for reading carefully and sharing responsibly.
 
 ## Audience-led watch and reader survey
-Include What We’re Watching in morning editions and maintain the signature section on the Charlemagne index. Each of up to three items has a dated sourced development, a clearly identified assessment and specific next evidence. Revisit earlier questions with what happened, what changed and whether the concern eased. Strategic Watch carries follow-up reporting and source records. Avoid carrying unresolved items forward as newly occurring events.
+Include What We’re Watching in both editions and maintain the signature section on the Charlemagne index. Each of up to three items has a dated sourced development, a clearly identified assessment and specific next evidence. Revisit earlier questions with what happened, what changed and whether the concern eased. Strategic Watch carries follow-up reporting and source records. Avoid carrying unresolved items forward as newly occurring events.
 Maintain a standing reader invitation under index.html#reader-interests and in Substack-ready packets. Ask for the reader's top three topics, a specific region or question, and preferred short briefing/deep analysis/video format. Collect through replies to Day Watch emails and comments on Substack. The website invitation is an outbound link and instructions, not a submitted-response form. Never claim a response was collected by the site itself.
 When authorized subscriber replies/comments or Tim-supplied feedback are available, aggregate topic counts and format preferences with collection dates, sample size and collection method. Explain self-selection and distinguish qualitative support, views, paid conversions and retention. Do not infer beliefs from identities or treat agreement as factual verification. Without responses, report no new audience data. Periodically ask Tim for an export or pasted responses if connected tools cannot retrieve them. Use evidence and public significance alongside reader interest when selecting coverage.
 
