@@ -10,6 +10,15 @@ Use morning-brief-YYYY-MM-DD.html and evening-brief-YYYY-MM-DD.html under news/c
 
 Keep the full paid analysis private and What We’re Watching inside the combined assessment. Keep urgent safety information free. Maintain hourly monitoring and reserve STRATEGIC UPDATE for significant developments including breakthroughs. Preserve earlier editions and links.
 
+## Private delivery for both editions · 13 December 2026
+
+In the single completion message for each verified edition, give Tim the live website link and two separate, complete articles. Put these labels outside the copy. Give each article its own title, edition, Pacific date and source links.
+
+1. **READY TO POST — The Day Watch Morning Brief** (or **The Day Watch Evening Brief**). Include all free reporting and the short preview.
+2. **READY TO POST — The Charlemagne Assessment & Strategic Watch**. Supply the full 350–600 word analysis as readable text with What We’re Watching inside it. Make it understandable on its own.
+
+Place the proposed paywall marker between the articles, outside both. Tim controls introductory access, subscriptions and publication on Substack. Keep full copy private in the response. Readers should never have to follow a link back to the public preview for the full analysis. Do not require screenshots or assembly. Keep the morning video materials separate after both articles.
+
 Owner: Dr. Tim James. Prepared 17 November 2026.
 
 ## Reader offer
