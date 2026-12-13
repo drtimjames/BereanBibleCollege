@@ -1,10 +1,12 @@
 # The Day Watch briefing guide
 
+Use **Charlemagne’s Assessment & Strategic Watch** as the official title in all new editions, previews, navigation, social metadata and Substack copy. Preserve historical article titles and URLs.
+
 ## The Day Watch motto · 13 December 2026
 
 **Readers should finish better informed, better prepared and more hopeful than when they began.**
 
-Print this exact sentence in bold once at the close of each Morning Brief, Evening Brief, Charlemagne Assessment & Strategic Watch and STRATEGIC UPDATE, including website and ready-to-post Substack versions. Keep it before administrative links and outside any paywall. In a combined web edition, one visible closing line serves both sections.
+Print this exact sentence in bold once at the close of each Morning Brief, Evening Brief, Charlemagne’s Assessment & Strategic Watch and STRATEGIC UPDATE, including website and ready-to-post Substack versions. Keep it before administrative links and outside any paywall. In a combined web edition, one visible closing line serves both sections.
 
 Immediately after the motto, close every edition, assessment and update with these exact two lines, preserving the apostrophe, spaces and hyphens. Place any reader invitation before this closing and keep administrative links separate.
 
@@ -30,26 +32,26 @@ Keep the full paid analysis private and What We’re Watching inside the combine
 In the single completion message for each verified edition, give Tim the live website link and two separate, complete articles. Put these labels outside the copy. Give each article its own title, edition, Pacific date and source links.
 
 1. **READY TO POST — The Day Watch Morning Brief** (or **The Day Watch Evening Brief**). Include all free reporting and the short preview.
-2. **READY TO POST — The Charlemagne Assessment & Strategic Watch**. Supply the full 350–600 word analysis as readable text with What We’re Watching inside it. Make it understandable on its own.
+2. **READY TO POST — Charlemagne’s Assessment & Strategic Watch**. Supply the full 350–600 word analysis as readable text with What We’re Watching inside it. Make it understandable on its own.
 
 Place the proposed paywall marker between the articles, outside both. Tim controls introductory access, subscriptions and publication on Substack. Keep full copy private in the response. Readers should never have to follow a link back to the public preview for the full analysis. Do not require screenshots or assembly. Keep the morning video materials separate after both articles.
 
 Owner: Dr. Tim James. Prepared 17 November 2026.
 
 ## Reader offer
-The Day Watch Morning Brief gives readers a compact, sourced account of consequential events. Strategic Development Watch supplies developing coverage and the regional map. The Charlemagne Assessment supplies deeper interpretation, implications and the next evidence to watch.
+The Day Watch Morning Brief gives readers a compact, sourced account of consequential events. Strategic Development Watch supplies developing coverage and the regional map. Charlemagne’s Assessment supplies deeper interpretation, implications and the next evidence to watch.
 
 The morning task prepares Substack and video drafts for Tim. Verified public web editions may be published under Tim's standing authorization. Substack email delivery and YouTube uploads require their own available authorized publishing route.
 
 ## Web presentation
-Use warm gold (#f3d58a) for The Day Watch Morning Brief H1, sky blue (#80ceff) for The Charlemagne Assessment H2, and soft green (#a4dfb1) for Scriptural perspective H2 against the existing dark background. Keep the assessment and scripture heading IDs as assessment and scripture. Add generous top spacing and a visible divider before both major sections. Keep story titles subordinate. Match the November 17 sample CSS for later public editions. Preserve semantic H1/H2 structure. Substack styling depends on its editor and theme capabilities.
+Use warm gold (#f3d58a) for The Day Watch Morning Brief H1, sky blue (#80ceff) for Charlemagne’s Assessment H2, and soft green (#a4dfb1) for Scriptural perspective H2 against the existing dark background. Keep the assessment and scripture heading IDs as assessment and scripture. Add generous top spacing and a visible divider before both major sections. Keep story titles subordinate. Match the November 17 sample CSS for later public editions. Preserve semantic H1/H2 structure. Substack styling depends on its editor and theme capabilities.
 
 ## Format
 - Subject: The Day Watch Morning Brief — [local date]
 - Subtitle: a sentence naming the consequential developments covered.
 - Opening: one sentence explaining the day's main question.
 - Three to five stories. Each gets 50–90 words with dated original sources, what changed, its significance, and the next evidence to watch. Use fewer stories when justified.
-- Free/paid boundary in Substack: immediately before The Charlemagne Assessment, after complete free reporting and source links.
+- Free/paid boundary in Substack: immediately before Charlemagne’s Assessment, after complete free reporting and source links.
 - Assessment: 350–600 original words connecting implications and competing explanations, ending with concrete evidence that would change the assessment.
 - Scriptural perspective: brief, textually grounded and clearly identified when included.
 - Companion video: 2–3 minutes with the same reporting date, source notes and one invitation to the full briefing. Derive it from the checked packet.
@@ -85,7 +87,7 @@ And the FAA continues to investigate Friday's disruption. Its published account 
 
 What connects these stories is the need to ask what the evidence actually establishes. A warning, an interception and a service failure each require their own follow-up. In the Gulf, look for documented damage, shipping restrictions and vessel movement. In Washington, follow public agency assessments and any disclosed court evidence. In aviation, follow the technical findings and the measures adopted to prevent a repeat.
 
-Our deeper Charlemagne Assessment asks what would change the picture. That question helps us remain alert and willing to revise our judgment.
+Our deeper Charlemagne’s Assessment asks what would change the picture. That question helps us remain alert and willing to revise our judgment.
 
 You can read today's free sample, inspect its sources and follow the Strategic Development Watch map at TheDayWatch.com. Subscribe through The Day Watch on Substack for our published studies and assessments. Thank you for reading carefully and sharing responsibly.
 
@@ -97,4 +99,4 @@ When authorized subscriber replies/comments or Tim-supplied feedback are availab
 
 ## Navigation and editorial consolidation — 12 December 2026
 
-Use the primary navigation labels TDW Brief / Charlemagne Assessment & Strategic Watch / Sources & Video / Archive / BBC Home / Subscribe. Remove the separate Strategic Watch navigation item. Preserve existing URLs and the Strategic Watch source records and map as supporting resources. The Charlemagne index is the combined report entrance. Place What We’re Watching inside the Charlemagne Assessment & Strategic Watch section of each daily edition, not as a third publication. Keep full paid assessment copy private and public previews clearly identified. This supersedes earlier conflicting navigation or section-placement instructions.
+Use the primary navigation labels TDW Brief / Charlemagne’s Assessment & Strategic Watch / Sources & Video / Archive / BBC Home / Subscribe. Remove the separate Strategic Watch navigation item. Preserve existing URLs and the Strategic Watch source records and map as supporting resources. The Charlemagne index is the combined report entrance. Place What We’re Watching inside Charlemagne’s Assessment & Strategic Watch section of each daily edition, not as a third publication. Keep full paid assessment copy private and public previews clearly identified. This supersedes earlier conflicting navigation or section-placement instructions.
