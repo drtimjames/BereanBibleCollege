@@ -1,5 +1,13 @@
 # Day Watch news structure
 
+## The Day Watch motto · 13 December 2026
+
+**Readers should finish better informed, better prepared and more hopeful than when they began.**
+
+Print this exact sentence in bold once at the close of each Morning Brief, Evening Brief, Charlemagne Assessment & Strategic Watch and STRATEGIC UPDATE, including website and ready-to-post Substack versions. Keep it before administrative links and outside any paywall. In a combined web edition, one visible closing line serves both sections.
+
+Use a compelling, accurate headline. Highlight verified progress in the subtitle when available. Close with a concrete reason for hope, a useful action or the next sign of recovery to watch. Preserve urgent warnings, acknowledge setbacks and uncertainty, and never promise a favorable outcome.
+
 ## Two free editions · 12 December 2026
 
 This policy supersedes earlier pilot instructions. Publish the Morning Brief at 0800 and Evening Brief at 1700 Pacific. On the first run at or after a slot, check main and prior deliveries and produce only the newest due edition if absent. Noon is a private marketing review only. Keep Notes off Substack until authorized zero-cost automatic posting is verified. Never require manual Notes.
