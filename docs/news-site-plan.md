@@ -1,10 +1,12 @@
 # Day Watch news structure
 
+Use **Charlemagne’s Assessment & Strategic Watch** as the official title in all new editions, previews, navigation, social metadata and Substack copy. Preserve historical article titles and URLs.
+
 ## The Day Watch motto · 13 December 2026
 
 **Readers should finish better informed, better prepared and more hopeful than when they began.**
 
-Print this exact sentence in bold once at the close of each Morning Brief, Evening Brief, Charlemagne Assessment & Strategic Watch and STRATEGIC UPDATE, including website and ready-to-post Substack versions. Keep it before administrative links and outside any paywall. In a combined web edition, one visible closing line serves both sections.
+Print this exact sentence in bold once at the close of each Morning Brief, Evening Brief, Charlemagne’s Assessment & Strategic Watch and STRATEGIC UPDATE, including website and ready-to-post Substack versions. Keep it before administrative links and outside any paywall. In a combined web edition, one visible closing line serves both sections.
 
 Immediately after the motto, close every edition, assessment and update with these exact two lines, preserving the apostrophe, spaces and hyphens. Place any reader invitation before this closing and keep administrative links separate.
 
@@ -44,4 +46,4 @@ Preserve working resources and distinguish external publishers from our reportin
 
 ## Navigation and editorial consolidation — 12 December 2026
 
-Use the primary navigation labels TDW Brief / Charlemagne Assessment & Strategic Watch / Sources & Video / Archive / BBC Home / Subscribe. Remove the separate Strategic Watch navigation item. Preserve existing URLs and the Strategic Watch source records and map as supporting resources. The Charlemagne index is the combined report entrance. Place What We’re Watching inside the Charlemagne Assessment & Strategic Watch section of each daily edition, not as a third publication. Keep full paid assessment copy private and public previews clearly identified. This supersedes earlier conflicting navigation or section-placement instructions.
+Use the primary navigation labels TDW Brief / Charlemagne’s Assessment & Strategic Watch / Sources & Video / Archive / BBC Home / Subscribe. Remove the separate Strategic Watch navigation item. Preserve existing URLs and the Strategic Watch source records and map as supporting resources. The Charlemagne index is the combined report entrance. Place What We’re Watching inside Charlemagne’s Assessment & Strategic Watch section of each daily edition, not as a third publication. Keep full paid assessment copy private and public previews clearly identified. This supersedes earlier conflicting navigation or section-placement instructions.
