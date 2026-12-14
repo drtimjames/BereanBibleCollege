@@ -46,6 +46,10 @@ The morning task prepares Substack and video drafts for Tim. Verified public web
 ## Web presentation
 Use warm gold (#f3d58a) for The Day Watch Morning Brief H1, sky blue (#80ceff) for Charlemagne’s Assessment H2, and soft green (#a4dfb1) for Scriptural perspective H2 against the existing dark background. Keep the assessment and scripture heading IDs as assessment and scripture. Add generous top spacing and a visible divider before both major sections. Keep story titles subordinate. Match the November 17 sample CSS for later public editions. Preserve semantic H1/H2 structure. Substack styling depends on its editor and theme capabilities.
 
+## Reasons for Hope · 14 December 2026
+
+For both editions, look for fresh U.S. stories outside geopolitics. Include **Reasons for Hope** within free U.S. Domestic Affairs on the website and in Substack-ready copy when independent evidence supports the story. Consider medical progress, practical inventions, neighbors helping neighbors, faith in action, economic opportunity, second chances and everyday courage. Show who helped, what changed for people and what remains uncertain. Distinguish promises from results. Skip promotional claims, filler and repeats.
+
 ## Format
 - Subject: The Day Watch Morning Brief — [local date]
 - Subtitle: a sentence naming the consequential developments covered.
