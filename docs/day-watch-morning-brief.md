@@ -104,3 +104,7 @@ When authorized subscriber replies/comments or Tim-supplied feedback are availab
 ## Navigation and editorial consolidation — 12 December 2026
 
 Use the primary navigation labels TDW Brief / Charlemagne’s Assessment & Strategic Watch / Sources & Video / Archive / BBC Home / Subscribe. Remove the separate Strategic Watch navigation item. Preserve existing URLs and the Strategic Watch source records and map as supporting resources. The Charlemagne index is the combined report entrance. Place What We’re Watching inside Charlemagne’s Assessment & Strategic Watch section of each daily edition, not as a third publication. Keep full paid assessment copy private and public previews clearly identified. This supersedes earlier conflicting navigation or section-placement instructions.
+
+## Charlemagne’s subscriber thumbnail · 15 December 2026
+
+Use a legible 1200 × 630 masthead like [the reference cover](../news/charlemagne/images/charlemagne-assessment-watch.png). On near-black navy, set “Charlemagne’s Assessment &” in #80ceff and “Strategic Watch” in #a4dfb1 in large bold serif type. Use a rounded dark panel for the edition and date in cream. Keep private text off the image. Use a dated image for each new edition, or the undated cover if necessary. Set absolute og:image and twitter:image URLs, dimensions, alt text and summary_large_image. Verify the live image and link it in the private delivery. Link fragments share the document’s metadata. Keep the regional map on Strategic Watch. Website metadata does not set a Substack post’s own cover.
