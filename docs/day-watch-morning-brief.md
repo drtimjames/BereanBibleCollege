@@ -4,15 +4,15 @@ Use **Charlemagne’s Assessment & Strategic Watch** as the official title in al
 
 ## The Day Watch motto · 13 December 2026
 
-**Readers should finish better informed, better prepared and more hopeful than when they began.**
+Readers should finish better informed, better prepared and more hopeful than when they began.
 
 Print this exact sentence in bold once at the close of each Morning Brief, Evening Brief, Charlemagne’s Assessment & Strategic Watch and STRATEGIC UPDATE, including website and ready-to-post Substack versions. Keep it before administrative links and outside any paywall. In a combined web edition, one visible closing line serves both sections.
 
 Immediately after the motto, close every edition, assessment and update with these exact two lines, preserving the apostrophe, spaces and hyphens. Place any reader invitation before this closing and keep administrative links separate.
 
 ```text
-Jesus came. He's coming again - to stay!
-- Tim
+**Jesus came. He's coming again - to stay!**
+*- Tim*
 ```
 
 Use a compelling, accurate headline. Highlight verified progress in the subtitle when available. Close with a concrete reason for hope, a useful action or the next sign of recovery to watch. Preserve urgent warnings, acknowledge setbacks and uncertainty, and never promise a favorable outcome.
