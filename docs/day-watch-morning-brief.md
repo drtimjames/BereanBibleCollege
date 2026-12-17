@@ -129,3 +129,5 @@ Include the membership comparison once in both daily Briefs, after free reportin
 
 ### Founders comparison presentation · 17 December 2026
 Place the membership comparison in its own enclosed box immediately below the mug advertisement. Match the ad’s midnight navy #0c1927, gold border #a68a53, rounded corners, cream serif text and gold subscription button; use green checkmarks and responsive three-column table. Preserve the single mug ad and the separate comparison box. Use the current 17 December Brief markup as the template. In Substack use a native table or equivalent readable text when custom styling is unavailable.
+
+Use the exact benefit label “Opportunities to participate in writing & editing book chapters”. Center both price headings and every checkmark/dash in their respective fixed-width columns, using identical horizontal padding.
