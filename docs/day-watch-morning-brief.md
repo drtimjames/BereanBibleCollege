@@ -137,3 +137,5 @@ Add a Founder-only comparison row: “Opportunity for published recognition as a
 Feature the distinctive author participation benefit inside the existing Founders comparison box, above the table: “Become part of the next book.” Explain selected advance chapters, writing/editing participation and possible merit-based published credit. Highlight the two participation/recognition row labels in existing sky blue #80ceff with bold weight. No third advertisement; preserve existing mug and comparison boxes.
 
 For the Founders comparison, explicitly preserve native table layout at every viewport: table/thead/tbody/tr/th/td display roles, fixed 56/22/22 percent colgroup, centered price and indicator cells with equal padding and no floats or transforms. Use identical checkmark font weight in both columns.
+
+Official Substack premium plan name is Founders Circle ($100/year); use that exact name in comparison column headers and promotional copy. Standard monthly $5 and annual $54 remain unchanged. Individual members may be called Founders.
