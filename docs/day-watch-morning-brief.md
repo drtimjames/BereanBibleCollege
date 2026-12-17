@@ -115,3 +115,8 @@ Use a legible 1200 × 630 masthead like [the reference cover](../news/charlemagn
 Treat the Substack subtitle as the edition’s front page. It must complete one clear thought within Substack’s visible space—normally no more than 160 characters—and name only the two or three developments that define the edition. Lead with a strong verified Reasons for Hope story when warranted. A development that cannot earn space in the subtitle is normally a supporting item, unless urgent public-safety needs require prominence.
 
 Target a three-to-five-minute read for the complete free Brief. Do not lengthen an edition to exhaust the day’s news. Select the most consequential verified changes and communicate them efficiently. Charlemagne’s Assessment explains why the evidence matters instead of repeating the free reporting. Keep Strategic Watch, Biblical Perspective and any Mission Today action concise. This rule governs both Morning and Evening Briefs and supersedes earlier story-count guidance when necessary.
+
+
+## Founders Circle author benefits · 17 December 2026
+
+Founding Members receive periodic advance access to selected book chapters, opportunities to discuss manuscripts and suggest editorial improvements in comments, and occasional complimentary book opportunities. Do not promise a fixed release schedule or a book for every member. Keep the full benefits on the standalone Founders page, a concise summary on the cover, and the daily invitation short. Preserve existing membership terms and do not change Substack settings without separate authorization.
