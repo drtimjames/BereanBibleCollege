@@ -63,7 +63,7 @@ code{
 }
 
 header{
-  position:sticky;
+  position:relative;
   top:0;
   z-index:20;
   background:rgba(6,8,13,.84);
