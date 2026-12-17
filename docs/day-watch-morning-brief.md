@@ -108,3 +108,10 @@ Use the primary navigation labels TDW Brief / Charlemagne’s Assessment & Strat
 ## Charlemagne’s subscriber thumbnail · 15 December 2026
 
 Use a legible 1200 × 630 masthead like [the reference cover](../news/charlemagne/images/charlemagne-assessment-watch.png). On near-black navy, set “Charlemagne’s Assessment &” in #80ceff and “Strategic Watch” in #a4dfb1 in large bold serif type. Use a rounded dark panel for the edition and date in cream. Keep private text off the image. Use a dated image for each new edition, or the undated cover if necessary. Set absolute og:image and twitter:image URLs, dimensions, alt text and summary_large_image. Verify the live image and link it in the private delivery. Link fragments share the document’s metadata. Keep the regional map on Strategic Watch. Website metadata does not set a Substack post’s own cover.
+
+
+## Subtitle priority and reading length · 16 December 2026
+
+Treat the Substack subtitle as the edition’s front page. It must complete one clear thought within Substack’s visible space—normally no more than 160 characters—and name only the two or three developments that define the edition. Lead with a strong verified Reasons for Hope story when warranted. A development that cannot earn space in the subtitle is normally a supporting item, unless urgent public-safety needs require prominence.
+
+Target a three-to-five-minute read for the complete free Brief. Do not lengthen an edition to exhaust the day’s news. Select the most consequential verified changes and communicate them efficiently. Charlemagne’s Assessment explains why the evidence matters instead of repeating the free reporting. Keep Strategic Watch, Biblical Perspective and any Mission Today action concise. This rule governs both Morning and Evening Briefs and supersedes earlier story-count guidance when necessary.
