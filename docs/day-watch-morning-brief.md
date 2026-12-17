@@ -120,3 +120,8 @@ Target a three-to-five-minute read for the complete free Brief. Do not lengthen 
 ## Founders Circle author benefits · 17 December 2026
 
 Founding Members receive periodic advance access to selected book chapters, opportunities to discuss manuscripts and suggest editorial improvements in comments, and occasional complimentary book opportunities. Do not promise a fixed release schedule or a book for every member. Keep the full benefits on the standalone Founders page, a concise summary on the cover, and the daily invitation short. Preserve existing membership terms and do not change Substack settings without separate authorization.
+
+
+## Founders membership comparison · 17 December 2026 (supersedes short daily invitation)
+
+Include the membership comparison once in both daily Briefs, after free reporting and before the paywall, alongside the existing mug invitation. Use checkmarks and dashes, with Annual $54 and Founder $100 (verify current terms before changing). Both: Charlemagne’s Assessment & Strategic Watch; Biblical Perspective. Founder only: advance access to selected book chapters; manuscript discussions; opportunities to suggest edits; occasional book giveaways; additional YouTube ministry support; exclusive mug for first 100 Founders; U.S. mug shipping included. Link to the standalone Founders page in Substack-ready copy. Keep giveaways occasional and do not promise every member a book. Preserve one invitation and existing design.
