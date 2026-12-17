@@ -125,3 +125,7 @@ Founding Members receive periodic advance access to selected book chapters, oppo
 ## Founders membership comparison · 17 December 2026 (supersedes short daily invitation)
 
 Include the membership comparison once in both daily Briefs, after free reporting and before the paywall, alongside the existing mug invitation. Use checkmarks and dashes, with Annual $54 and Founder $100 (verify current terms before changing). Both: Charlemagne’s Assessment & Strategic Watch; Biblical Perspective. Founder only: advance access to selected book chapters; manuscript discussions; opportunities to suggest edits; occasional book giveaways; additional YouTube ministry support; exclusive mug for first 100 Founders; U.S. mug shipping included. Link to the standalone Founders page in Substack-ready copy. Keep giveaways occasional and do not promise every member a book. Preserve one invitation and existing design.
+
+
+### Founders comparison presentation · 17 December 2026
+Place the membership comparison in its own enclosed box immediately below the mug advertisement. Match the ad’s midnight navy #0c1927, gold border #a68a53, rounded corners, cream serif text and gold subscription button; use green checkmarks and responsive three-column table. Preserve the single mug ad and the separate comparison box. Use the current 17 December Brief markup as the template. In Substack use a native table or equivalent readable text when custom styling is unavailable.
