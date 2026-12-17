@@ -135,3 +135,5 @@ Use the exact benefit label “Opportunities to participate in writing & editing
 Add a Founder-only comparison row: “Opportunity for published recognition as a contributor or contributing editor”. Recognition is merit-based, subject to substantial contributions, author approval and contributor consent; never guaranteed by membership.
 
 Feature the distinctive author participation benefit inside the existing Founders comparison box, above the table: “Become part of the next book.” Explain selected advance chapters, writing/editing participation and possible merit-based published credit. Highlight the two participation/recognition row labels in existing sky blue #80ceff with bold weight. No third advertisement; preserve existing mug and comparison boxes.
+
+For the Founders comparison, explicitly preserve native table layout at every viewport: table/thead/tbody/tr/th/td display roles, fixed 56/22/22 percent colgroup, centered price and indicator cells with equal padding and no floats or transforms. Use identical checkmark font weight in both columns.
