@@ -133,3 +133,5 @@ Place the membership comparison in its own enclosed box immediately below the mu
 Use the exact benefit label “Opportunities to participate in writing & editing book chapters”. Center both price headings and every checkmark/dash in their respective fixed-width columns, using identical horizontal padding.
 
 Add a Founder-only comparison row: “Opportunity for published recognition as a contributor or contributing editor”. Recognition is merit-based, subject to substantial contributions, author approval and contributor consent; never guaranteed by membership.
+
+Feature the distinctive author participation benefit inside the existing Founders comparison box, above the table: “Become part of the next book.” Explain selected advance chapters, writing/editing participation and possible merit-based published credit. Highlight the two participation/recognition row labels in existing sky blue #80ceff with bold weight. No third advertisement; preserve existing mug and comparison boxes.
