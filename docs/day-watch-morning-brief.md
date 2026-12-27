@@ -105,9 +105,9 @@ When authorized subscriber replies/comments or Tim-supplied feedback are availab
 
 Use the primary navigation labels TDW Brief / Charlemagne’s Assessment & Strategic Watch / Sources & Video / Archive / BBC Home / Subscribe. Remove the separate Strategic Watch navigation item. Preserve existing URLs and the Strategic Watch source records and map as supporting resources. The Charlemagne index is the combined report entrance. Place What We’re Watching inside Charlemagne’s Assessment & Strategic Watch section of each daily edition, not as a third publication. Keep full paid assessment copy private and public previews clearly identified. This supersedes earlier conflicting navigation or section-placement instructions.
 
-## Charlemagne’s subscriber thumbnail · 15 December 2026
+## Reusable edition cover
 
-Use a legible 1200 × 630 masthead like [the reference cover](../news/charlemagne/images/charlemagne-assessment-watch.png). On near-black navy, set “Charlemagne’s Assessment &” in #80ceff and “Strategic Watch” in #a4dfb1 in large bold serif type. Use a rounded dark panel for the edition and date in cream. Keep private text off the image. Use a dated image for each new edition, or the undated cover if necessary. Set absolute og:image and twitter:image URLs, dimensions, alt text and summary_large_image. Verify the live image and link it in the private delivery. Link fragments share the document’s metadata. Keep the regional map on Strategic Watch. Website metadata does not set a Substack post’s own cover.
+Use [The Day Watch cover](../news/charlemagne/images/day-watch-cover.png) for every Morning and Evening Brief. Keep the same image for both editions and identify Morning or Evening in the post title. Keep the publication date in the live edition’s dateline. Use the shared image URL in Open Graph and Twitter metadata for new editions and verify that the image loads. Keep subscriber-only text private. Select the same image in Substack when authorized access is available. Website metadata does not set the Substack post’s cover.
 
 
 ## Subtitle priority and reading length · 16 December 2026
