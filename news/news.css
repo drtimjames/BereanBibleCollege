@@ -2,3 +2,23 @@
 /* Direct article navigation, without animated scrolling. */
 html { scroll-behavior: auto !important; }
 :target { scroll-margin-top: 24px; }
+
+/* Day Watch light editorial theme — 30 December 2026. Opt in on reader-facing pages. */
+body.tdw-light{--navy:#fff;--gold:#92701c;--line:#dedbd4;background:#fff;color:#333;font:19px/1.65 Georgia,"Times New Roman",serif}
+.tdw-light header,.tdw-light .news-navigation{background:#fff;color:#333;border-bottom:1px solid #dedbd4}
+.tdw-light header .brand{font-size:clamp(1.2rem,3vw,1.8rem);letter-spacing:0;text-transform:none}
+.tdw-light .news-navigation a,.tdw-light .news-navigation a span{color:#333!important;font-family:Georgia,"Times New Roman",serif}
+.tdw-light a{color:#92701c;text-decoration:underline;text-underline-offset:2px}
+.tdw-light a:focus-visible{outline:3px solid #92701c;outline-offset:3px}
+.tdw-light main{max-width:900px}
+.tdw-light h1{font-size:clamp(2rem,5vw,3.3rem);color:#333}
+.tdw-light h2,.tdw-light h3{color:#333}
+.tdw-light .cards,.tdw-light .topic-grid{grid-template-columns:1fr;gap:0}
+.tdw-light .card,.tdw-light .item,.tdw-light .topic-grid article{background:#fff;border:0;border-bottom:1px solid #dedbd4;border-radius:0;padding:18px 0}
+.tdw-light .card p{margin:0}
+.tdw-light time,.tdw-light .meta,.tdw-light .tag{color:#92701c;font-size:.85em}
+.tdw-light .day-watch-subscribe,.tdw-light .morning-brief-link{background:#92701c!important;color:#fff!important;border-radius:3px;text-decoration:none}
+.tdw-light .tdw-edition{background:#fff!important;color:#333!important;padding:0!important;border-radius:0!important;max-width:740px!important}
+.tdw-light .tdw-edition h1,.tdw-light .tdw-edition h2,.tdw-light .tdw-edition h3,.tdw-light .tdw-edition h2 span{color:#333!important}
+.tdw-light .tdw-edition h2{border-color:#dedbd4!important}
+.tdw-light .tdw-edition a{color:#92701c!important}
