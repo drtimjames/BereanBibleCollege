@@ -160,3 +160,8 @@ Tim directs a serious simplification. Substack is the complete reader-facing edi
 ## Light editorial theme — 30 December 2026, 1700 Pacific
 
 Use body class `tdw-light` with `news.css?v=20261230-light` on new public daily editions and retain it on the news hub. White background, charcoal Georgia serif, dark gold #92701C, single-column live feed. Substack carries the complete edition, with native paywall after the public Founders and Children’s H.E.L.P. sections and Beyond the Headlines introduction. Public website contains previews only of paid analysis. Link directly to the corresponding Substack edition when its URL is confirmed. Retain archives, existing anchors, source links and fallback navigation. Use one signature at the end of the Substack edition. No schedule or access changes.
+
+
+## Mandatory edition changeover — 30 December 2026
+
+At 08:00 and 17:00 America/Los_Angeles, the daily edition must be ready and the public news hub and Charlemagne index must point to that same dated edition, including its assessment title, preview and anchor. Prepare before the deadline; verify the deployed destination and displayed edition, not just HTTP 200. Keep the last verified edition if the new edition is unavailable and explicitly report a missed deadline. Preserve the tdw-light class and current live updates; do not overwrite concurrent changes. Hourly Strategic Watch does not own this transition. A repository commit alone does not establish timely deployment.
